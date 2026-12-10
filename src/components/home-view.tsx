@@ -25,7 +25,7 @@ export function HomeView() {
             Put water, power, and heat on one wall.
           </h1>
           <p className="rise rise-3 mt-4 max-w-xl font-display text-xl leading-snug text-ink">
-            The Education Revolution Pocket Guide, Volume 24: Tiny Houses
+            Blue and the Awesome Dudes Mini Field Guides, Volume 24: Tiny Houses
           </p>
           <p className="rise rise-3 mt-1 text-sm text-muted">by Blue and the Awesome Dudes</p>
           <p className="rise rise-3 mt-5 max-w-xl text-lg leading-relaxed text-ink">

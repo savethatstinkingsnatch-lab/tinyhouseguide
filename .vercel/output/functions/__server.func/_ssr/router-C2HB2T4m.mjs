@@ -933,7 +933,7 @@ function Shell({ children }) {
 				className: "mx-auto max-w-6xl px-5 py-12",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "max-w-3xl text-sm leading-relaxed text-muted",
-					children: "A planning guide, not a permit and not a code book. Trailer houses are often reviewed as RVs. Houses on a foundation are dwellings, with different rules for the service, AFCI, and energy. Gas work, the electrical service, and structure may require a license where you live. Your inspector’s reading wins. Blue and the Awesome Dudes are not responsible for fines, failed inspections, fire, carbon monoxide, water damage, or injury. Part of The Education Revolution pocket guide series. Privacy: This guide does not collect your name, email, or any personal information. Your checklist marks are saved only on your own device."
+					children: "A planning guide, not a permit and not a code book. Trailer houses are often reviewed as RVs. Houses on a foundation are dwellings, with different rules for the service, AFCI, and energy. Gas work, the electrical service, and structure may require a license where you live. Your inspector’s reading wins. Blue and the Awesome Dudes are not responsible for fines, failed inspections, fire, carbon monoxide, water damage, or injury. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This guide does not collect your name, email, or any personal information. Your checklist marks are saved only on your own device."
 				})
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", {

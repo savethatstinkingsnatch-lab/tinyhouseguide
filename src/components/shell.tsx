@@ -52,8 +52,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           the service, AFCI, and energy. Gas work, the electrical service, and structure
           may require a license where you live. Your inspector’s reading wins. Blue and
           the Awesome Dudes are not responsible for fines, failed inspections, fire,
-          carbon monoxide, water damage, or injury. Part of The Education Revolution
-          pocket guide series. Privacy: This guide does not collect your name, email, or
+          carbon monoxide, water damage, or injury. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This guide does not collect your name, email, or
           any personal information. Your checklist marks are saved only on your own device.
         </p>
       </footer>

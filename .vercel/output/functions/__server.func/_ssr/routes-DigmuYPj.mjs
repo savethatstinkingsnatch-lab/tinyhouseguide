@@ -119,7 +119,7 @@ function HomeView() {
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "rise rise-3 mt-4 max-w-xl font-display text-xl leading-snug text-ink",
-					children: "The Education Revolution Pocket Guide, Volume 24: Tiny Houses"
+					children: "Blue and the Awesome Dudes Mini Field Guides, Volume 24: Tiny Houses"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "rise rise-3 mt-1 text-sm text-muted",
